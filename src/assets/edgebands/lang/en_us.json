@@ -1,0 +1,14 @@
+{
+  "edgebands.settings.title": "Edge Bands",
+  "edgebands.settings.outer": "Outer band",
+  "edgebands.settings.inner": "Inner band",
+  "edgebands.settings.opacity": "Opacity %s%%",
+  "edgebands.settings.surface_blend": "Surface blend %s%%",
+  "edgebands.settings.band_width": "Width per band",
+  "edgebands.settings.leaf_mode": "Leaves",
+  "edgebands.settings.render_layer": "Layer",
+  "edgebands.settings.preview": "Preview on dark and light surfaces",
+  "edgebands.settings.defaults": "Defaults",
+  "edgebands.settings.apply": "Apply",
+  "edgebands.settings.save_failed": "Settings could not be saved to edgebands.properties."
+}

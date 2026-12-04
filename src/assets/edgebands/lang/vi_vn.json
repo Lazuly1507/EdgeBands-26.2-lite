@@ -1,0 +1,14 @@
+{
+  "edgebands.settings.title": "Viền khối Edge Bands",
+  "edgebands.settings.outer": "Dải sát mép",
+  "edgebands.settings.inner": "Dải bên trong",
+  "edgebands.settings.opacity": "Độ đục %s%%",
+  "edgebands.settings.surface_blend": "Hòa màu bề mặt %s%%",
+  "edgebands.settings.band_width": "Độ dày mỗi dải",
+  "edgebands.settings.leaf_mode": "Viền lá",
+  "edgebands.settings.render_layer": "Chế độ vẽ",
+  "edgebands.settings.preview": "Xem trước trên nền tối và nền sáng",
+  "edgebands.settings.defaults": "Mặc định",
+  "edgebands.settings.apply": "Áp dụng",
+  "edgebands.settings.save_failed": "Không lưu được vào edgebands.properties."
+}

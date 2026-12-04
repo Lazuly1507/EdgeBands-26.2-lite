@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "edgebands",
+  "version": "0.3.12-lite+26.2",
+  "name": "Edge Bands Lite",
+  "description": "Two-band, world-space borders baked into client chunk meshes.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.edgebands.EdgeBands"],
+    "modmenu": ["dev.edgebands.EdgeBandsModMenu"]
+  },
+  "suggests": { "modmenu": "*" },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-command-api-v2": "*",
+    "fabric-model-loading-api-v1": "*",
+    "fabric-renderer-api-v1": "*"
+  }
+}
